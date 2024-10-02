@@ -54,14 +54,12 @@ When a user searches the ReVot (@ReVngx_bot) on Telegram, the user will initiate
 
 # Reference
 
-● https://cloud.google.com/vision
-● https://yandex.com/dev/direct/doc/dg-v4/concepts/ad-image.html
-● https://www.microsoft.com/en-us/bing/apis/bing-image-search-api
-● https://services.tineye.com/TinEyeAPI
-● https://core.telegram.org/bots
-● https://core.telegram.org/api
-● https://docs.microsoft.com/en-us/azure/virtual-machines/
-● https://docs.microsoft.com/en-us/learn/modules/create-linux-virtual-machi
-ne-in-azure/
-● https://docs.microsoft.com/en-us/learn/modules/create-linux-virtual-machi
-ne-in-azure/7-manage-vm
+* https://cloud.google.com/vision
+* https://yandex.com/dev/direct/doc/dg-v4/concepts/ad-image.html
+* https://www.microsoft.com/en-us/bing/apis/bing-image-search-api
+* https://services.tineye.com/TinEyeAPI
+* https://core.telegram.org/bots
+* https://core.telegram.org/api
+* https://docs.microsoft.com/en-us/azure/virtual-machines/
+* https://docs.microsoft.com/en-us/learn/modules/create-linux-virtual-machine-in-azure/
+* https://docs.microsoft.com/en-us/learn/modules/create-linux-virtual-machine-in-azure/7-manage-vm
